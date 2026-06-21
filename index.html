@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Centro de Informações CBF</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loading">
+  <div class="loader"></div>
+  <h1>CENTRO DE INFORMAÇÕES DA SELEÇÃO BRASILEIRA</h1>
+  <p>Acesso exclusivo da comissão técnica</p>
+  <button onclick="enterSystem()">ACESSAR SISTEMA</button>
+</div>
+
+<div id="app" class="hidden">
+<header>
+  <h1>🇧🇷 Seleção Brasileira</h1>
+  <p>Centro de Dados dos Convocados</p>
+</header>
+
+<section class="hero">
+  <h2>Convocados</h2>
+  <input id="search" placeholder="Pesquisar jogador..." onkeyup="filterPlayers()">
+</section>
+
+<div id="players" class="grid"></div>
+
+<div id="modal" class="modal hidden">
+ <div class="modal-content">
+   <button class="close" onclick="closeModal()">✕</button>
+   <div class="photo">FOTO</div>
+   <h2 id="playerName"></h2>
+   <p>Substitua aqui pela história completa do atleta.</p>
+ </div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
